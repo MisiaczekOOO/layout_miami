@@ -1,0 +1,28 @@
+.product-card{
+    display: flex;
+    flex-direction: column;
+
+    &__image{
+        border-radius: 4px;
+    }
+
+    &__name{
+        margin-top: 24px;
+        font-family: "Space Grotesk", sans-serif;
+        font-size: 18px;
+        line-height: 140%;
+    }
+
+    &__description{
+        font-family: "Space Mono";
+        line-height: 140%;
+        font-size: 16px;
+        margin-top: 8px;
+    }
+
+    &__price{
+        font-family: "Space Grotesk";
+        font-weight: 700;
+        margin-top: 12px;
+    }
+}
