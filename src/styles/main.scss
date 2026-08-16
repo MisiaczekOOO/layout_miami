@@ -1,7 +1,4 @@
-@import 'utils';
-@import 'fonts';
-@import 'typography';
+@import '../styles/blocks/hero.scss';
+@import './utils/utils';
 
-body {
-  background: $c-gray;
-}
+
