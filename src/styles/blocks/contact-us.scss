@@ -1,0 +1,33 @@
+.contact-us{
+    padding: 48px 20px;
+
+
+    &__title{
+        font-size: 32px;
+        font-family: "Space Grotesk", sans-serif;
+        font-weight: 700;
+        line-height: 100%;
+        color: #292929;
+    }
+
+    &__content-box{
+        display: flex;
+        flex-direction: column;
+        margin-top: 56px;
+    }
+
+    &__form-box{
+        width: 100%;
+    }
+
+    @media (min-width: 744px){
+        padding: 80px 74px;
+    }
+
+    @media (min-width: 1260px){
+        &__content-box{
+            flex-direction: row;
+            gap: 24px;
+        }
+    }
+}

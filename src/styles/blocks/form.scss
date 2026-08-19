@@ -1,0 +1,56 @@
+.form{
+    margin-top: 48px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 100%;
+
+    &__input, &__textarea{
+        width: 100%;
+        padding: 14px;
+        border-radius: 8px;
+        border: none;
+        background-color: #F8F8FA;
+        font-size: 14px;
+        font-family: 'Space Mono';
+        line-height: 140%;
+        &::placeholder{
+            color: #7E7E83;
+        }
+    }
+
+    &__textarea{
+        resize: vertical;
+        width: 100%;
+        overflow: hidden;
+    }
+
+    &__button{
+        padding: 14px;
+        font-family: 'Space Grotesk';
+        line-height: 27px;
+        border-radius: 8px;
+        margin-top: 16px;
+        background-color: #292929;
+        border: 2px solid #292929;
+        color: white;
+        font-weight: 700;
+        cursor: pointer;
+        transition: all 0.2s;
+
+        &:hover{
+            background-color: #F8F8FA;
+            border-color: #F0F1F4;
+            color: #292929;
+        }
+    }
+
+    @media (min-width: 744px){
+        margin-top: 56px;
+    }
+
+    @media (min-width: 1260px){
+        margin-top: 0;
+        width: 83%;
+    }
+}

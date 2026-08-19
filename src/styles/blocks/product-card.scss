@@ -1,9 +1,30 @@
 .product-card{
     display: flex;
     flex-direction: column;
+    width: 100%;
 
     &__image{
         border-radius: 4px;
+        aspect-ratio: 1/1;
+        width: 100%;
+
+        &--phone {
+            background-image: url('/src/images/Phone1-image--mobile.png');
+            background-size: cover;
+            background-position: center;
+        }
+
+        &--ear {
+            background-image: url('/src/images/Ear2-image--mobile.png');
+            background-size: cover;
+            background-position: center;
+        }
+
+        &--ear-stick{
+            background-image: url('/src/images/EarStick-image--mobile.png');
+            background-size: cover;
+            background-position: center;
+        }
     }
 
     &__name{
@@ -11,6 +32,7 @@
         font-family: "Space Grotesk", sans-serif;
         font-size: 18px;
         line-height: 140%;
+        color: #292929;
     }
 
     &__description{
@@ -18,11 +40,32 @@
         line-height: 140%;
         font-size: 16px;
         margin-top: 8px;
+        color: #292929;
     }
 
     &__price{
         font-family: "Space Grotesk";
         font-weight: 700;
         margin-top: 12px;
+        color: #292929;
+    }
+
+    @media (min-width: 744px){
+        &__image{
+            &--phone {
+                background-image: url('/src/images/Phone1-image--tablet.png');
+            }
+
+            &--ear {
+                background-image: url('/src/images/Ear2-image--tablet.png');
+            }
+
+            &--ear-stick{
+                background-image: url('/src/images/EarStick-image--tablet.png');
+            }
+        }
+    }
+
+    @media (min-width: 1260px){
     }
 }

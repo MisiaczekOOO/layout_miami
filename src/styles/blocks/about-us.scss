@@ -1,0 +1,55 @@
+.about-us{
+    padding-block: 48px;
+    
+    &__image{
+        max-width: 100vw;
+        height: 320px;
+        background-image: url('../images/about-us-image-cover--mobile.png');
+        background-size: cover;
+        background-position: center;
+    }
+    &__content-wrapper{
+        margin-top: 48px;
+        padding-inline: 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    &__title{
+        font-size: 32px;
+        font-family: "Space Grotesk", sans-serif;
+        font-weight: 700;
+        line-height: 100%;
+    }
+
+    &__description{
+        font-size: 16px;
+        font-family: 'Space Mono';
+        line-height: 140%;
+        color: #292929;
+    }
+
+    @media (min-width: 744px){
+        &__image{
+            background-image: url('../images/about-us-image-cover--tablet.png');
+            height: 400px;
+        }
+
+        &__content-wrapper{
+            margin-top: 56px;
+            padding-inline: 73px;
+            flex-direction: row;
+        }
+
+        &__title, &__description{
+            width: 100%;
+        }
+    }
+
+    @media (min-width: 1260px){
+        &__image{
+            height: 460px;
+        }
+    }
+}

@@ -6,7 +6,10 @@
       name="viewport"
       content="width=device-width, initial-scale=1.0"
     />
-    <title>Miami</title>
+    <title>Nothing</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
     <link
       rel="stylesheet"
       href="src/styles/main.scss"
@@ -17,6 +20,130 @@
     ></script>
   </head>
   <body>
-    <h1>Miami</h1>
+    <header class="header">
+      <a href="" class="header__logo">
+        <img src="/src/images/logo.svg" alt="" class="header__logo-image">
+      </a>
+      <div class="header__buttons-box">
+        <a href="" class="header__phone"><img class="header__phone-icon" src="" alt=""></a>
+      </div>
+    </header>
+    <main class="main">
+      <section class="hero main__section">
+        <h1 class="hero__title">Bring joy back <br>to the everyday</h1>
+      </section>
+      <section class="recommended main__section">
+        <h2 class="recommended__title">
+          Recommended
+        </h2>
+        <div class="recommended__product-box">
+          <div class="product-card">
+            <div class="product-card__image product-card__image--phone"></div>
+            <h3 class="product-card__name">Phone (1)</h3>
+            <p class="product-card__description">
+              Designed with instinct, to bring joy back to the everyday. Through the Glyph Interface, a perfected OS and exceptional dual camera. All startlingly fast.
+            </p>
+            <p class="product-card__price">$ 499.00</p>
+          </div>
+
+          <div class="product-card">
+            <div class="product-card__image product-card__image--ear"></div>
+
+            <h3 class="product-card__name">Ear (2)</h3>
+            <p class="product-card__description">
+              Perfecting the path from artist to ear. So that music sounds just as it was intended.
+            </p>
+            <p class="product-card__price">$ 149.00</p>
+          </div>
+
+          <div class="product-card">
+            <div class="product-card__image product-card__image--ear-stick"></div>
+            <h3 class="product-card__name">Ear (stick)</h3>
+            <p class="product-card__description">
+              Tech you can’t feel. Leaving just space for sound to come to life. Powered by custom sound technology.
+            </p>
+            <p class="product-card__price">$ 119.00</p>
+          </div>
+        </div>
+      </section>
+      <section class="products">
+        <h2 class="products__title">
+          Browse Nothing products by category
+        </h2>
+        <div class="products__box">
+          <div class="products-display">
+            <div class="products-display__image-box">
+              <div class="products-display__image products-display__image--big products-display__image--phone-birds"></div>
+              <div class="products-display__image products-display__image--small products-display__image--earphones"></div>
+            </div>
+            <h3 class="products-display__name">All products</h3>
+          </div>
+          <div class="products-display">
+            <div class="products-display__image-box">
+              <div class="products-display__image products-display__image--small products-display__image--earphone-single"></div>
+              <div class="products-display__image products-display__image--big products-display__image--earstick"></div>
+            </div>
+            <h3 class="products-display__name">Audio</h3>
+          </div>
+          <div class="products-display">
+            <div class="products-display__image-box">
+              <div class="products-display__image products-display__image--big products-display__image--phone"></div>
+              <div class="products-display__image products-display__image--small products-display__image--charger"></div>
+            </div>
+            <h3 class="products-display__name">Accessories</h3>
+          </div>
+        </div>
+        <a href="/" class="products__button">
+          View all
+        </a>
+      </section>
+      <section class="about-us">
+        <div class="about-us__image"></div>
+        <div class="about-us__content-wrapper">
+          <h2 class="about-us__title">
+            About us
+          </h2>
+          <p class="about-us__description">
+            We're a London-based tech company on a mission to remove barriers between people and technology.
+            <br><br>
+            To do this, we're crafting intuitive, flawlessly connected products that improve our lives without getting in the way.
+            No confusing tech-speak. No silly product names. Just artistry, passion and trust. And products we’re proud to share with our friends and family. Simple.
+            <br><br>
+            Because beautiful tech shouldn't be complicated.
+          </p>
+        </div>
+      </section>
+      <section class="contact-us">
+        <h2 class="contact-us__title">Contact us</h2>
+        <div class="contact-us__content-box">
+          <div class="contact-us__form-box">
+            <form action="" class="form contact-us__form">
+              <input type="text" placeholder="Name" class="form__input">
+              <input type="email" name="email" id="email" class="form__input" placeholder="Email">
+              <textarea class="form__textarea" placeholder="Message"></textarea>
+              <input type="submit" value="Send" class="form__button">
+            </form>
+          </div>
+          <div class="direct-info-box contact-us__direct-info-box">
+            <div class="direct-info-box__box">
+              <p class="direct-info-box__title">Phone</p>
+              <h3 class="direct-info-box__contact-info">+1 234 5555-55-55</h3>
+            </div>
+            <div class="direct-info-box__box">
+              <p class="direct-info-box__title">Email</p>
+              <h3 class="direct-info-box__contact-info">hello@nothing.com</h3>
+            </div>
+            <div class="direct-info-box__box">
+              <p class="direct-info-box__title">Address</p>
+              <h3 class="direct-info-box__contact-info">
+                400 first ave.<br>
+                suite 700<br>
+                Minneapolis, MN 55401
+              </h3>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
   </body>
 </html>
